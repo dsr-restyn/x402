@@ -1,6 +1,6 @@
 {
   "name": "extract.dkta.dev",
   "category": "Infrastructure & Tooling",
-  "description": "Pay-per-call web content extraction for AI agents. Send a URL, get clean readable text via Mozilla Readability. $0.001/request in USDC on Base mainnet via x402. No API keys, no subscriptions.",
+  "description": "Pay-per-call web content extraction for AI agents. Send a URL, get clean readable text via Mozilla Readability. Priced in USDC on Base mainnet via x402. No API keys, no subscriptions.",
   "websiteUrl": "https://extract.dkta.dev"
 }
